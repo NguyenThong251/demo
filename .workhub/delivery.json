@@ -1,0 +1,9 @@
+{
+  "goal": "Identify the responsive grid demo in the browser tab.",
+  "done": [
+    {
+      "criterion": "The HTML title is Responsive Grid Demo and both local grid stylesheets resolve to tracked files.",
+      "check": "demo-html"
+    }
+  ]
+}
